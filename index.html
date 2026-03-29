@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Lucro Real - Pare de rodar no escuro</title>
+    <meta name="description"
+        content="Descubra quanto realmente sobra no seu bolso. O sistema definitivo para motoristas de aplicativo calcularem seu lucro real, descontando combustível e gastos invisíveis.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+
+    <!-- Phosphor Icons for modern slick icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Tracking UTMify -->
+    <script>
+      window.pixelId = "69c9a086678eab6d9ef7e10c";
+      var a = document.createElement("script");
+      a.setAttribute("async", "");
+      a.setAttribute("defer", "");
+      a.setAttribute("src", "https://cdn.utmify.com.br/scripts/pixel/pixel.js");
+      document.head.appendChild(a);
+    </script>
+    <script
+      src="https://cdn.utmify.com.br/scripts/utms/latest.js"
+      data-utmify-prevent-xcod-sck
+      data-utmify-prevent-subids
+      async
+      defer
+    ></script>
+</head>
+
+<body>
+
+    <!-- Urgency Bar -->
+    <div class="urgency-bar">
+        <p>⏳ Oferta volta ao preço normal <strong>em 24h</strong></p>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero">
+        <div class="hero-glow"></div>
+        <div class="container hero-container">
+            <h1 class="hero-title">Pare de rodar sem saber <span class="highlight-gradient">quanto você realmente
+                    ganha</span></h1>
+
+            <div class="hero-mockup-wrapper" style="width: 100%; max-width: 800px; margin: 2rem auto 1rem; position: relative; z-index: 2;">
+                <img src="assets/img/mockup-hero.png" alt="Mockup Sistema de Lucro Real" style="width: 100%; height: auto; border-radius: 16px; object-fit: contain;">
+            </div>
+            
+            <div style="text-align: center; max-width: 900px; margin: 0 auto 1.5rem; position: relative; z-index: 2;">
+                <p style="color: #94a3b8; font-size: 1.15rem; font-weight: 400; line-height: 1.5;">
+                    Descubra quanto realmente sobra no seu bolso, já descontando gasolina, manutenção e gastos invisíveis.
+                </p>
+                
+                <div style="margin-top: 1.5rem; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;">
+                    <p style="text-decoration: line-through; color: #ef4444; font-size: 1.1rem; margin-bottom: 0;">De R$ 47,00</p>
+                    <p style="color: #94a3b8; font-size: 0.9rem; margin-bottom: 0;">por apenas</p>
+                    <p style="color: #10b981; font-size: 2.8rem; font-weight: 800; margin-top: 4px; text-shadow: 0 0 15px rgba(16, 185, 129, 0.3);">R$ 14,90</p>
+                </div>
+            </div>
+
+            <a href="#offer" class="cta-button glow-effect">
+                <span>QUERO VER MEU LUCRO REAL</span>
+                <i class="ph ph-arrow-right"></i>
+            </a>
+
+            <div class="hero-features">
+                <div class="feature-badge"><i class="ph-fill ph-check-circle"></i> Resultado em minutos</div>
+                <div class="feature-badge"><i class="ph-fill ph-check-circle"></i> Sem complicação</div>
+                <div class="feature-badge"><i class="ph-fill ph-check-circle"></i> Feito pra motorista de app</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Problem Section -->
+    <section class="problem-section">
+        <div class="container">
+            <div class="problem-grid">
+                <div class="problem-content">
+                    <h2>Você está vendo o <span class="text-red">dinheiro errado</span></h2>
+                    <p class="lead">Todo dia você roda… trabalha… faz corrida…</p>
+                    <p>E olha pro aplicativo achando que aquilo é seu ganho. <strong>Mas não é.</strong></p>
+                    <div class="alert-box">
+                        <i class="ph ph-warning-circle"></i>
+                        <p>Aquilo é só o <strong>BRUTO</strong>. O lucro de verdade está escondido nos detalhes que você
+                            ignora.</p>
+                    </div>
+                </div>
+
+                <div class="problem-list" style="text-align: center;">
+                    <h3 style="margin-bottom: 2rem;">O que está escondendo seu lucro:</h3>
+                    <ul style="max-width: 340px; margin: 0 auto 2.5rem; text-align: left;">
+                        <li style="padding: 10px 16px; font-size: 1.05rem;"><i class="ph ph-gas-pump"></i> Combustível</li>
+                        <li style="padding: 10px 16px; font-size: 1.05rem;"><i class="ph ph-hamburger"></i> Lanches e Refeições</li>
+                        <li style="padding: 10px 16px; font-size: 1.05rem;"><i class="ph ph-money"></i> Pequenos gastos do dia</li>
+                        <li style="padding: 10px 16px; font-size: 1.05rem;"><i class="ph ph-wrench"></i> Desgaste do carro ou moto</li>
+                    </ul>
+                    <p class="warning-text text-center">Tudo isso vai saindo… pouco a pouco…<br><strong>👉 até sobrar
+                            muito menos do que você imagina.</strong></p>
+                </div>
+            </div>
+
+            <div class="danger-box">
+                <h3 class="danger-title">A verdade simples (e perigosa)</h3>
+                <p>Você pode estar trabalhando o dia inteiro… <strong>👉 e ganhando muito menos do que pensa.</strong>
+                </p>
+                <div class="divider">ou pior:</div>
+                <p class="text-red-strong"><strong>👉 rodando no prejuízo sem perceber.</strong></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section class="solution-section">
+        <div class="container">
+            <div class="solution-header">
+                <img src="assets/img/logo.png" alt="Sistema de Lucro Real" class="logo-image"
+                    style="max-height: 120px; width: auto; margin-bottom: 2rem;">
+                <h1 class="product-title">Sistema de <span>Lucro Real</span><br>do Motorista de App</h1>
+                <p>Um sistema simples que revela o que o aplicativo não mostra:<br><span class="highlight">Seu lucro
+                        REAL</span></p>
+            </div>
+
+            <div class="features-wrapper">
+                <h2 class="section-title">📊 Tudo organizado pra você enxergar o que realmente importa:</h2>
+
+                <div class="features-grid">
+                    <!-- Feature 1 -->
+                    <div class="feature-card glass-card">
+                        <div class="feature-icon" style="font-size: 2rem; font-style: normal;">✅</div>
+                        <h3>Resumo do Dia</h3>
+                        <p class="feature-sub">Veja em segundos:</p>
+                        <ul>
+                            <li>quanto entrou</li>
+                            <li>quanto saiu</li>
+                            <li>quanto realmente sobrou</li>
+                            <li>quanto você ganhou por hora</li>
+                        </ul>
+                        <p class="feature-result">👉 aqui você descobre a verdade do seu dia</p>
+                    </div>
+
+                    <!-- Feature 2 -->
+                    <div class="feature-card glass-card">
+                        <div class="feature-icon" style="font-size: 2rem; font-style: normal;">⛽</div>
+                        <h3>Combustível <span class="badge-small">auto</span></h3>
+                        <ul>
+                            <li>quanto você rodou</li>
+                            <li>quanto gastou de verdade</li>
+                        </ul>
+                        <p class="feature-result">👉 sem chute, sem achismo</p>
+                    </div>
+
+                    <!-- Feature 3 -->
+                    <div class="feature-card glass-card">
+                        <div class="feature-icon" style="font-size: 2rem; font-style: normal;">🧾</div>
+                        <h3>Gastos Invisíveis</h3>
+                        <ul>
+                            <li>lanches, café, água e refeições</li>
+                            <li>pequenos gastos</li>
+                        </ul>
+                        <p class="feature-result">👉 o dinheiro que some sem você perceber</p>
+                    </div>
+
+                    <!-- Feature 4 -->
+                    <div class="feature-card glass-card">
+                        <div class="feature-icon" style="font-size: 2rem; font-style: normal;">🔧</div>
+                        <h3>Manutenção</h3>
+                        <ul>
+                            <li>desgaste do veículo calculado por uso</li>
+                        </ul>
+                        <p class="feature-result">👉 você entende o custo real de rodar</p>
+                    </div>
+
+                    <!-- Feature 5 -->
+                    <div class="feature-card glass-card">
+                        <div class="feature-icon" style="font-size: 2rem; font-style: normal;">🎯</div>
+                        <h3>Meta Diária</h3>
+                        <ul>
+                            <li>quanto você quer ganhar</li>
+                            <li>quanto já fez e quanto falta</li>
+                        </ul>
+                        <p class="feature-result">👉 você para de rodar sem direção</p>
+                    </div>
+
+                    <!-- Feature 6 -->
+                    <div class="feature-card glass-card">
+                        <div class="feature-icon" style="font-size: 2rem; font-style: normal;">📅</div>
+                        <h3>Resumo Mensal</h3>
+                        <ul>
+                            <li>total ganho e total gasto</li>
+                            <li>lucro real acumulado</li>
+                        </ul>
+                        <p class="feature-result">👉 visão clara do seu mês</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Transformation Section -->
+    <section class="transformation-section">
+        <div class="container container-small">
+            <h2 class="text-center">Em poucos minutos, você vai saber:</h2>
+            <ul class="check-list">
+                <li><i class="ph-fill ph-check-circle"></i> Se vale a pena continuar rodando hoje</li>
+                <li><i class="ph-fill ph-check-circle"></i> Quanto realmente ganhou</li>
+                <li><i class="ph-fill ph-check-circle"></i> Onde está perdendo dinheiro</li>
+                <li><i class="ph-fill ph-check-circle"></i> Como melhorar seu resultado</li>
+            </ul>
+
+            <div class="before-after glass-card">
+                <h3 class="text-center text-gradient">⚠️ Isso muda completamente o jogo</h3>
+                <div class="comparison">
+                    <div class="before">
+                        <span class="label">Antes</span>
+                        <p>👉 você roda no <strong>escuro</strong></p>
+                    </div>
+                    <div class="after">
+                        <span class="label">Depois</span>
+                        <p>👉 você toma decisão com base no <strong>lucro real</strong></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="container">
+            <h2 class="section-title text-center">💬 O que motoristas estão dizendo:</h2>
+            <style>
+                .gallery-wrapper {
+                    position: relative;
+                    width: 100%;
+                    max-width: 320px;
+                    margin: 0 auto;
+                }
+                .gallery-track {
+                    display: flex;
+                    overflow-x: auto;
+                    scroll-snap-type: x mandatory;
+                    scroll-behavior: smooth;
+                    scrollbar-width: none;
+                    gap: 15px;
+                    padding-bottom: 1rem;
+                }
+                .gallery-track::-webkit-scrollbar {
+                    display: none;
+                }
+                .gallery-item {
+                    scroll-snap-align: center;
+                    width: 100%;
+                    flex-shrink: 0;
+                    border-radius: 16px;
+                    box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+                    border: 1px solid rgba(255,255,255,0.05);
+                    object-fit: cover;
+                }
+                .gallery-nav {
+                    position: absolute;
+                    top: 50%;
+                    transform: translateY(-50%);
+                    background: rgba(30, 41, 59, 0.9);
+                    color: white;
+                    border: 1px solid rgba(255,255,255,0.1);
+                    border-radius: 50%;
+                    width: 48px;
+                    height: 48px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    cursor: pointer;
+                    z-index: 10;
+                    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+                    transition: all 0.3s ease;
+                    font-size: 1.2rem;
+                }
+                .gallery-nav.prev {
+                    left: -24px;
+                }
+                .gallery-nav.next {
+                    right: -24px;
+                }
+                .gallery-nav:hover {
+                    background: var(--primary);
+                    color: black;
+                    transform: translateY(-50%) scale(1.1);
+                }
+                @media (max-width: 768px) {
+                    .gallery-wrapper {
+                        max-width: 70vw;
+                    }
+                    .gallery-nav {
+                        width: 40px;
+                        height: 40px;
+                        font-size: 1rem;
+                    }
+                    .gallery-nav.prev {
+                        left: -15px;
+                    }
+                    .gallery-nav.next {
+                        right: -15px;
+                    }
+                }
+            </style>
+            
+            <div class="gallery-wrapper">
+                <button class="gallery-nav prev" id="btn-prev">❮</button>
+                <div class="gallery-track" id="testimonial-gallery">
+                    <img src="assets/img/depoimento1.png" alt="Depoimento 1" class="gallery-item">
+                    <img src="assets/img/depoimento2.png" alt="Depoimento 2" class="gallery-item">
+                    <img src="assets/img/depoimento3.png" alt="Depoimento 3" class="gallery-item">
+                </div>
+                <button class="gallery-nav next" id="btn-next">❯</button>
+            </div>
+
+            <script>
+                document.addEventListener("DOMContentLoaded", () => {
+                    const track = document.getElementById("testimonial-gallery");
+                    const btnPrev = document.getElementById("btn-prev");
+                    const btnNext = document.getElementById("btn-next");
+
+                    if(track && btnPrev && btnNext) {
+                        btnPrev.addEventListener("click", () => {
+                            if (track.scrollLeft <= 5) {
+                                track.scrollTo({ left: track.scrollWidth, behavior: 'smooth' });
+                            } else {
+                                track.scrollBy({ left: -(track.clientWidth + 15), behavior: 'smooth' });
+                            }
+                        });
+                        btnNext.addEventListener("click", () => {
+                            const maxScroll = track.scrollWidth - track.clientWidth;
+                            if (Math.ceil(track.scrollLeft) >= maxScroll - 5) {
+                                track.scrollTo({ left: 0, behavior: 'smooth' });
+                            } else {
+                                track.scrollBy({ left: (track.clientWidth + 15), behavior: 'smooth' });
+                            }
+                        });
+                    }
+                });
+            </script>
+        </div>
+    </section>
+
+    <!-- Offer Section -->
+    <section class="offer-section" id="offer">
+        <div class="container container-small">
+            <div class="offer-card glass-card glow-border">
+                <h2 class="offer-title">🔥 O que você recebe hoje:</h2>
+                <ul class="deliverables">
+                    <li><i class="ph-fill ph-check-circle text-green"></i> <span><strong>Acesso Imediato</strong> ao
+                            Sistema Lucro Real</span></li>
+                    <li><i class="ph-fill ph-check-circle text-green"></i> <span><strong>Dashboard central</strong> com
+                            os resultados do dia</span></li>
+                    <li><i class="ph-fill ph-check-circle text-green"></i> <span><strong>Calculadora automática</strong>
+                            de combustível e manutenção</span></li>
+                    <li><i class="ph-fill ph-check-circle text-green"></i> <span><strong>Mapeador de gastos</strong>
+                            invisíveis para estancar perdas</span></li>
+                </ul>
+
+                <div class="price-box">
+                    <p class="price-label"
+                        style="text-decoration: line-through; color: #ef4444; font-size: 1.2rem; margin-bottom: -10px;">
+                        De R$ 47,00</p>
+                    <p class="price-label" style="font-size: 1.1rem; margin-top: 10px;">por apenas</p>
+                    <div class="price-value">R$ 14,90</div>
+                    <p class="price-sub">Pagamento único. Acesso vitalício.</p>
+                </div>
+
+                <a href="https://go.perfectpay.com.br/PPU38CQ9KHK" class="cta-button pulse-effect">
+                    <span>DESCOBRIR GANHO POR HORA</span>
+                </a>
+                <div style="text-align: center; margin-top: 1.5rem;">
+                    <img src="assets/img/selo.png" alt="Compra Segura e Garantida" style="max-width: 250px; width: 100%; opacity: 0.9;">
+                </div>
+
+                <div class="guarantee-box">
+                    <div class="guarantee-icon"><i class="ph-fill ph-shield-check"></i></div>
+                    <div class="guarantee-text">
+                        <h4>🔒 Garantia de 7 dias</h4>
+                        <p>Use o sistema por 7 dias. Se você não entender melhor quanto realmente ganha, ou não enxergar
+                            onde está perdendo dinheiro… <strong>👉 basta pedir reembolso. Sem burocracia.</strong></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container container-small">
+            <h2 class="section-title text-center">❓ Perguntas frequentes</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <h4>Preciso ser especialista em tecnologia?</h4>
+                    <p>Não. O sistema já está pronto. Você só preenche e ele calcula tudo automaticamente.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Funciona pra Uber, 99 e delivery?</h4>
+                    <p>Sim. Serve pra qualquer motorista de app.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Posso usar no celular?</h4>
+                    <p>Sim. Pode usar tanto no celular quanto no computador.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Leva quanto tempo pra usar?</h4>
+                    <p>Menos de 2 minutos por dia.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>O acesso é imediato?</h4>
+                    <p>Sim. Pagou, recebeu no seu e-mail.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="container container-small text-center">
+            <div class="warning-alert">
+                <i class="ph-fill ph-warning"></i>
+                <p><strong>⚠️ Aviso direto:</strong> Enquanto você não vê seu lucro real… 👉 você pode estar perdendo
+                    dinheiro todos os dias sem perceber.</p>
+            </div>
+
+            <h2 class="footer-title"># Pare de olhar só o bruto.</h2>
+            <p class="footer-subtitle">Veja o que realmente sobra.</p>
+
+            <div class="copyright">
+                <p>&copy; 2024 Sistema de Lucro Real. Todos os direitos reservados.</p>
+                <p class="disclaimer">Este site não é afiliado à Uber, 99, iFood ou outras plataformas. Os resultados
+                    dependem do uso correto da ferramenta e da rotina do motorista.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Adaptive Bottom Blur -->
+    <div id="dynamic-blur" class="bottom-blur-layer"></div>
+    <style>
+        .bottom-blur-layer {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100vw;
+            height: 10vh;
+            pointer-events: none; /* Mantém toda a funcionalidade dos botões rodapé ativa */
+            z-index: 40; 
+            background: linear-gradient(to bottom, transparent, rgba(15, 23, 42, 0.7));
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            opacity: 0;
+            will-change: opacity;
+        }
+    </style>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const blurLayer = document.getElementById('dynamic-blur');
+            let ticking = false;
+
+            const updateBlur = () => {
+                const scrollY = window.scrollY;
+                const docHeight = Math.max(document.body.scrollHeight, document.documentElement.scrollHeight);
+                const winHeight = window.innerHeight;
+                const distanceToBottom = docHeight - (scrollY + winHeight);
+
+                // Fade In gradual do começo da página
+                let opacity = scrollY > 50 ? Math.min((scrollY - 50) / 400, 1) : 0;
+                
+                // Fade Out gradual ao chegar nos últimos 300px da página (desaparece ao fim)
+                if (distanceToBottom < 300) {
+                    const fadeOutMultiplier = Math.max(0, distanceToBottom / 300);
+                    opacity = opacity * fadeOutMultiplier;
+                }
+                
+                blurLayer.style.opacity = opacity;
+                ticking = false;
+            };
+
+            window.addEventListener('scroll', () => {
+                if (!ticking) {
+                    window.requestAnimationFrame(updateBlur);
+                    ticking = true;
+                }
+            }, { passive: true });
+            
+            updateBlur();
+        });
+    </script>
+    
+    <!-- Scripts Externos -->
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
